@@ -1,0 +1,10 @@
+# TXON_04 — Rule-Based AI Assistant with Basic Utilities
+# The rule-based core (assistant.py) and the terminal interface (cli.py)
+# need NOTHING beyond the Python 3.10+ standard library.
+# These packages are only needed for the optional parts below.
+
+streamlit>=1.36   # Web chat UI (app.py). Required only for `streamlit run app.py`.
+
+# Optional — only needed if you enable OpenAI mode (OPENAI_API_KEY).
+# The assistant is fully rule-based and works without it.
+openai>=1.0
